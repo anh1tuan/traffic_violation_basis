@@ -1,0 +1,20 @@
+names:
+- btrl
+- bus
+- car
+- green
+- helmet
+- motorbike
+- no_helmet
+- red
+- yellow
+nc: 9
+roboflow:
+  license: CC BY 4.0
+  project: traffic-violation-detection-lqqh1
+  url: https://universe.roboflow.com/bigdata-lt763/traffic-violation-detection-lqqh1/dataset/1
+  version: 1
+  workspace: bigdata-lt763
+test: ../test/images
+train: /content/drive/MyDrive/item5/traffic/train
+val: /content/drive/MyDrive/item5/traffic/valid
